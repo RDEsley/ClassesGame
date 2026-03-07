@@ -75,50 +75,6 @@ o ninja atacou usando shuriken
 
 ---
 
-## 🚀 Como Executar
-
-### Pré-requisitos
-
-- ✅ Interpretador ou compilador da linguagem utilizada (JavaScript, Python, Java, etc.)
-
-### Passo a Passo
-
-```bash
-# 1. Clone o repositório
-git clone https://github.com/RDEsley/Jogo_Heroi.git
-
-# 2. Acesse a pasta do projeto
-cd Jogo_Heroi
-
-# 3. Execute o arquivo principal (ajuste conforme a linguagem)
-# Exemplo JavaScript: node index.js
-# Exemplo Python: python main.py
-# Exemplo Java: java Main
-```
-
----
-
-## 📂 Estrutura do Projeto
-
-```
-Jogo_Heroi/
-├── Heroi.js          # ou Heroi.py, Heroi.java
-├── index.js          # ou main.py, Main.java
-└── README.md
-```
-
-**Classe sugerida:**
-
-```
-Heroi
-├── nome: string
-├── idade: number
-├── tipo: string (mago | guerreiro | monge | ninja)
-└── atacar(): void
-```
-
----
-
 ## 📖 Aprendizados
 
 Durante o desenvolvimento deste projeto, foram praticados:
